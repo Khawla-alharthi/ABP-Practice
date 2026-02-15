@@ -1,0 +1,29 @@
+.modal {
+  &.show {
+    display: block;
+    opacity: 1;
+  }
+}
+
+.modal-backdrop {
+  &.show {
+    opacity: 0.5;
+  }
+}
+
+.table {
+  td, th {
+    vertical-align: middle;
+  }
+}
+
+.btn {
+  i {
+    margin-right: 4px;
+  }
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}

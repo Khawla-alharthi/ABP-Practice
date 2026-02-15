@@ -1,0 +1,4 @@
+global:
+  tlsSecret: "practice-local-tls"
+  abpStudioClient:
+    studioUrl: "http://abp-studio-proxy:38271"

@@ -1,0 +1,31 @@
+{
+  "Culture": "ar",
+  "Texts": {
+    "Menu:Home": "الرئيسية",
+    "Welcome": "مرحبًا",
+    "LongWelcomeMessage": "مرحبًا بك في التطبيق. هذا مشروع بدء يعتمد على ABP. لمزيد من المعلومات، قم بزيارة abp.io.",
+    "Menu:BookStore": "مكتبة الكتب",
+    "Menu:Books": "الكتب",
+    "Actions": "الإجراءات",
+    "Close": "إغلاق",
+    "Delete": "حذف",
+    "Edit": "تعديل",
+    "PublishDate": "تاريخ النشر",
+    "NewBook": "كتاب جديد",
+    "Name": "الاسم",
+    "Type": "النوع",
+    "Price": "السعر",
+    "CreationTime": "وقت الإنشاء",
+    "AreYouSure": "هل أنت متأكد؟",
+    "AreYouSureToDelete": "هل أنت متأكد من رغبتك في حذف هذا العنصر؟",
+    "Enum:BookType.0": "غير محدد",
+    "Enum:BookType.1": "مغامرة",
+    "Enum:BookType.2": "سيرة ذاتية",
+    "Enum:BookType.3": "ديستوبيا",
+    "Enum:BookType.4": "خيالي",
+    "Enum:BookType.5": "رعب",
+    "Enum:BookType.6": "علمي",
+    "Enum:BookType.7": "خيال علمي",
+    "Enum:BookType.8": "شعر"
+  }
+}

@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/MOD.Practice.Domain/MOD.Practice.Domain.csproj" />
+        <Project Path="src/MOD.Practice.Application/MOD.Practice.Application.csproj" />
+        <Project Path="src/MOD.Practice.EntityFrameworkCore/MOD.Practice.EntityFrameworkCore.csproj" />
+        <Project Path="src/MOD.Practice.Domain.Shared/MOD.Practice.Domain.Shared.csproj" />
+        <Project Path="src/MOD.Practice.Application.Contracts/MOD.Practice.Application.Contracts.csproj" />
+        <Project Path="src/MOD.Practice.HttpApi/MOD.Practice.HttpApi.csproj" />
+        <Project Path="src/MOD.Practice.HttpApi.Client/MOD.Practice.HttpApi.Client.csproj" />
+        <Project Path="src/MOD.Practice.DbMigrator/MOD.Practice.DbMigrator.csproj" />
+        <Project Path="src/MOD.Practice.HttpApi.Host/MOD.Practice.HttpApi.Host.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/MOD.Practice.Application.Tests/MOD.Practice.Application.Tests.csproj" />
+        <Project Path="test/MOD.Practice.EntityFrameworkCore.Tests/MOD.Practice.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/MOD.Practice.TestBase/MOD.Practice.TestBase.csproj" />
+        <Project Path="test/MOD.Practice.Domain.Tests/MOD.Practice.Domain.Tests.csproj" />
+        <Project Path="test/MOD.Practice.HttpApi.Client.ConsoleTestApp/MOD.Practice.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

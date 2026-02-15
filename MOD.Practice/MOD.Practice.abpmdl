@@ -1,0 +1,124 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXTheme": {
+      "version": "5.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"      
+    },
+    "Volo.Abp.TextTemplateManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.LanguageManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.OpenIddict.Pro": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.Gdpr": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.AuditLogging.Pro": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.Identity.Pro": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.Account.Pro": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "02/12/2026 04:33:01 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "MOD.Practice.Application": {
+      "path": "src/MOD.Practice.Application/MOD.Practice.Application.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.Application.Tests": {
+      "path": "test/MOD.Practice.Application.Tests/MOD.Practice.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "MOD.Practice.Domain.Shared": {
+      "path": "src/MOD.Practice.Domain.Shared/MOD.Practice.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.Application.Contracts": {
+      "path": "src/MOD.Practice.Application.Contracts/MOD.Practice.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.HttpApi": {
+      "path": "src/MOD.Practice.HttpApi/MOD.Practice.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.HttpApi.Client": {
+      "path": "src/MOD.Practice.HttpApi.Client/MOD.Practice.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.EntityFrameworkCore.Tests": {
+      "path": "test/MOD.Practice.EntityFrameworkCore.Tests/MOD.Practice.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "MOD.Practice.EntityFrameworkCore": {
+      "path": "src/MOD.Practice.EntityFrameworkCore/MOD.Practice.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.TestBase": {
+      "path": "test/MOD.Practice.TestBase/MOD.Practice.TestBase.abppkg",
+      "folder": "test"
+    },
+    "MOD.Practice.Domain.Tests": {
+      "path": "test/MOD.Practice.Domain.Tests/MOD.Practice.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "MOD.Practice.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/MOD.Practice.HttpApi.Client.ConsoleTestApp/MOD.Practice.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "MOD.Practice.DbMigrator": {
+      "path": "src/MOD.Practice.DbMigrator/MOD.Practice.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.HttpApi.Host": {
+      "path": "src/MOD.Practice.HttpApi.Host/MOD.Practice.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "MOD.Practice.Domain": {
+      "path": "src/MOD.Practice.Domain/MOD.Practice.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

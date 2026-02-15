@@ -1,0 +1,4 @@
+image:
+  repository: "practice/angular"
+  tag: "latest"
+  pullPolicy: IfNotPresent

@@ -1,0 +1,25 @@
+{
+  "production": true,
+  "application": {
+    "baseUrl":"http://localhost:4200",
+    "name": "Practice",
+    "logoUrl": ""
+  },
+  "oAuthConfig": {
+    "issuer": "https://localhost:44352/",
+    "redirectUri": "http://localhost:4200",
+    "clientId": "Practice_App",
+    "responseType": "code",
+    "scope": "offline_access openid profile email phone Practice"
+  },
+  "apis": {
+    "default": {
+      "url": "https://localhost:44352",
+      "rootNamespace": "Practice"
+    },
+    "AbpAccountPublic": {
+      "url": "https://localhost:44352",
+      "rootNamespace": "AbpAccountPublic"
+    }
+  }
+}
